@@ -1,0 +1,305 @@
+.student-root {
+  min-height: 100vh;
+  background: #f3f4f6;
+}
+
+.student-main {
+  width: 100%;
+  padding: 24px 32px 40px;
+  box-sizing: border-box;
+}
+
+/* Header */
+
+.student-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.student-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+
+.student-subtitle {
+  margin: 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.student-user {
+  text-align: right;
+}
+
+.student-user-name {
+  font-weight: 600;
+}
+
+.student-user-email {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.student-logout-btn {
+  margin-top: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  cursor: pointer;
+  color: #374151;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.student-logout-btn:hover {
+  background: #f3f4f6;
+  border-color: #cbd5e1;
+}
+
+/* Summary cards */
+
+.student-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.student-summary-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.student-icon-green {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.student-icon-purple {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+/* Profile */
+
+.student-profile {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.student-profile-name {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.student-profile-email,
+.student-profile-dob {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.student-wallet-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+/* Certs */
+
+.student-certs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.student-cert-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.student-cert-title {
+  font-weight: 600;
+}
+
+.student-cert-date {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.student-cert-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.student-cert-nft {
+  color: #4f46e5;
+}
+
+/* Responsive */
+
+@media (max-width: 960px) {
+  .student-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .student-certs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .student-main {
+    padding: 16px;
+  }
+
+  .student-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .student-user {
+    text-align: left;
+  }
+}
+
+.student-cert-footer {
+  margin-top: 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.hash-block {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+}
+
+.hash-block code {
+  font-size: 11px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.qr-block {
+  flex-shrink: 0;
+}
+
+.cert-qr-img {
+  width: 96px;
+  height: 96px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+
+/* ===== Student profile & wallet section ===== */
+
+.student-profile-grid {
+  display: flex;
+  gap: 40px;
+  align-items: stretch;
+  margin-top: 16px;
+}
+
+/* Cột thông tin bên trái */
+.student-profile-left {
+  flex: 1.1;
+  padding-right: 24px;
+  border-right: 1px solid #e5e7eb;
+}
+
+.student-profile-left p {
+  margin: 4px 0;
+}
+
+.student-profile-value {
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+/* Cột ví blockchain bên phải */
+.student-wallet-section {
+  flex: 0.9;
+  background: linear-gradient(135deg, #f9fafb, #eef2ff);
+  border-radius: 18px;
+  padding: 18px 22px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.student-wallet-title {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #0f172a;
+}
+
+.student-wallet-section .muted {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Chip địa chỉ ví */
+.student-wallet-section .chip.mono {
+  background: #e0ebff;
+  color: #1d4ed8;
+  border-radius: 999px;
+  font-size: 12px;
+  padding-inline: 14px;
+  padding-block: 4px;
+}
+
+/* Nút trong cột ví */
+.student-wallet-section .btn-primary,
+.student-wallet-section .btn-secondary {
+  width: 100%;
+  margin-top: 12px;
+}
+
+/* Responsive: mobile thì xếp dọc lại */
+@media (max-width: 768px) {
+  .student-profile-grid {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .student-profile-left {
+    padding-right: 0;
+    border-right: none;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 16px;
+  }
+
+  .student-wallet-section {
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  }
+}
+
+/* Label trong 3 card tóm tắt */
+.student-summary-item .muted {
+  font-size: 14px;
+  color: #6b7280;     /* xám vừa phải */
+  opacity: 1;         /* ép hết mờ */
+}
+
+/* Giá trị chính: mã SV, trạng thái, chương trình */
+.student-summary-item .stat {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;     /* chữ đậm, dễ đọc */
+}
